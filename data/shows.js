@@ -61,6 +61,16 @@
 
 window.VOID_SHOWS = [
   {
+    date: "2026-11-27",
+    venue: "Vern's",
+    city: "Calgary, AB",
+    event: "",
+    bill: ["Bravis Tarker","VO!D","Jane Decay"],
+    ticketUrl: "",
+    youtubeId: "",
+    photos: 0
+  },
+  {
     date: "2026-09-11",
     venue: "The Dive Bar",
     city: "Edmonton, AB",
