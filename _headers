@@ -9,3 +9,18 @@
 
 /assets/css/*
   Content-Type: text/css; charset=utf-8
+
+# Security headers for every page. These are safe defaults for a static
+# site: they don't change how anything looks or plays.
+#   nosniff            - browsers won't guess file types (blocks a class of tricks)
+#   X-Frame-Options    - other sites can't load this site inside a hidden frame
+#   Referrer-Policy    - outgoing links only reveal "thevoid.band", not full URLs
+#   Permissions-Policy - the site never needs camera, mic, location or payments,
+#                        so nothing embedded in it can ask for them either
+#   HSTS               - browsers always use https:// for this domain
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Strict-Transport-Security: max-age=31536000
